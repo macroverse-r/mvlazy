@@ -166,15 +166,7 @@ mvlazy is under active development. Current priorities include:
 
 ## License
 
-This package is part of the macroverse ecosystem and is available under
-dual licensing:
-
-- **Open Source**: AGPL-3.0 for academic and non-commercial use
-- **Commercial**: Alternative licensing available for commercial
-  applications
-
-For commercial licensing inquiries, please contact the package
-maintainer.
+This package is part of the macroverse ecosystem and is licensed under AGPL-3.0.
 
 ## See Also
 
